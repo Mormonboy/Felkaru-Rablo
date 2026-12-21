@@ -210,6 +210,12 @@ footer {
         font-size: 25px;
     }
 }
+/* A kártyák és rovatok leírása; a címeket nem érinti. */
+.card p, .section-note {
+    text-align: justify;
+    hyphens: auto;
+    overflow-wrap: break-word;
+}
 </style>
 </head>
 
@@ -238,15 +244,32 @@ footer {
         <p class="section-note">Forrásolt hírek, tudósítások és tényfeltáró cikkek.</p>
 
         <div class="grid" id="hirek-lista">
-            <!-- ÚJ HÍRKÁRTYÁK HELYE: a legfrissebbet másold a lista elejére.
-            <a class="card" href="uj-cikk.html">
+            <!-- ÚJ HÍRKÁRTYÁK HELYE -->
+            <a class="card" href="2026-12-21-operahaz-atvilagitas.html">
                 <span class="card-label">Hír</span>
-                <h3>A cikk címe</h3>
-                <p>A cikk egymondatos ajánlója.</p>
+                <h3>Mit lehet tudni az Operaház átvilágításából?</h3>
+                <p>A fenntartói vizsgálat beszerzéseket és a szerződésnyilvántartást is kifogásolta. A kivonatból nem állapítható meg minden érintett szerződés és összeg.</p>
             </a>
-            -->
+
+            <a class="card" href="2026-12-21-mohacsi-duna-hid.html">
+                <span class="card-label">Hír</span>
+                <h3>Helyére került a mohácsi Duna-híd egyik ártéri íve</h3>
+                <p>A második ártéri híd ívszerkezete elkészült a miniszter közlése szerint. A korábbi előleg-visszafizetés nem azonos a beruházás teljes megtakarításával.</p>
+            </a>
+
+            <a class="card" href="2026-12-21-aszod-idokozi-valasztas.html">
+                <span class="card-label">Hír</span>
+                <h3>Pénzes Tiborc Szabolcs nyerte az aszódi időközit</h3>
+                <p>A független Pénzes Tiborc Szabolcs az érvényes szavazatok 69,09 százalékát kapta az aszódi időközi polgármester-választáson.</p>
+            </a>
+
+            <a class="card" href="2026-12-21-aranykonvoj-hajdu-vedoje.html">
+                <span class="card-label">Hír</span>
+                <h3>Megszólalt Hajdu János védője az aranykonvojügyben</h3>
+                <p>Hampó Norbert az ATV-ben vitatta védence felelősségét. Az ügyészség korábban jogellenes fogva tartás miatt közölt gyanúsítást a volt TEK-vezetővel.</p>
+            </a>
         </div>
-        <p id="hirek-ures">Hamarosan itt jelennek meg a hírek és tudósítások.</p>
+        <p id="hirek-ures" hidden>Hamarosan itt jelennek meg a hírek és tudósítások.</p>
     </section>
 <div class="cf-turnstile"
 
