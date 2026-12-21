@@ -1,247 +1,46 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="hu">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Influenszerek – Félkarú Rabló</title>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Influenszerek | Félkarú Rabló</title>
+<meta name="description" content="Influenszerek és propagandisták.">
 <style>
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    background: #fff9eb;
-    color: #17130e;
-    font-family: Calibri, Arial, sans-serif;
-    line-height: 1.75;
-}
-
-header {
-    background: #f5d89a;
-    border-bottom: 4px solid #c99a3b;
-    padding: 30px 20px 24px;
-    text-align: center;
-}
-
-header h1 {
-    margin: 0;
-    font-family: Georgia, serif;
-    font-size: 38px;
-    font-weight: normal;
-}
-
-header p {
-    margin: 7px 0 0;
-    font-size: 16px;
-}
-
-.container {
-    max-width: 1000px;
-    margin: 35px auto;
-    padding: 0 22px;
-}
-
-.back {
-    display: inline-block;
-    margin-bottom: 28px;
-    color: #684817;
-    text-decoration: none;
-    font-size: 15px;
-}
-
-.back:hover {
-    text-decoration: underline;
-}
-
-.category {
-    color: #8a641f;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    font-size: 13px;
-    font-weight: bold;
-    margin-bottom: 12px;
-}
-
-h2 {
-    font-family: Georgia, serif;
-    font-size: 37px;
-    line-height: 1.25;
-    font-weight: normal;
-    margin: 0 0 15px;
-}
-
-.intro {
-    font-size: 18px;
-    margin-bottom: 32px;
-    max-width: 750px;
-}
-
-.section-line {
-    height: 3px;
-    background: #c99a3b;
-    width: 75px;
-    margin-bottom: 30px;
-}
-
-.articles {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
-}
-
-.card {
-    display: block;
-    background: #fff0cf;
-    border: 1px solid #e8cf99;
-    border-top: 5px solid #c99a3b;
-    border-radius: 4px;
-    padding: 27px 25px;
-    text-decoration: none;
-    color: #17130e;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 7px 18px rgba(100, 70, 20, 0.13);
-}
-
-.card-category {
-    color: #8a641f;
-    text-transform: uppercase;
-    letter-spacing: 1.2px;
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 12px;
-}
-
-.card h3 {
-    font-family: Georgia, serif;
-    font-size: 25px;
-    line-height: 1.35;
-    font-weight: normal;
-    margin: 0 0 13px;
-}
-
-.card p {
-    font-size: 17px;
-    line-height: 1.6;
-    margin: 0 0 20px;
-}
-
-.read-more {
-    color: #805719;
-    font-weight: bold;
-    font-size: 15px;
-}
-
-footer {
-    background: #f1d69b;
-    border-top: 3px solid #c99a3b;
-    padding: 25px 20px;
-    text-align: center;
-    margin-top: 55px;
-}
-
-footer a {
-    color: #4b3513;
-    text-decoration: none;
-    margin: 0 10px;
-    font-size: 14px;
-}
-
-footer a:hover {
-    text-decoration: underline;
-}
-
-@media (max-width: 650px) {
-    header h1 {
-        font-size: 30px;
-    }
-
-    h2 {
-        font-size: 30px;
-    }
-
-    .container {
-        margin-top: 25px;
-        padding: 0 17px;
-    }
-
-    .articles {
-        grid-template-columns: 1fr;
-    }
-
-    .card h3 {
-        font-size: 23px;
-    }
-
-    footer a {
-        display: inline-block;
-        margin: 6px 8px;
-    }
-}
+*{box-sizing:border-box}
+body{margin:0;background:#fff9eb;color:#17130e;font:1.0625rem/1.6 Calibri,Arial,sans-serif}
+header{background:#f5d89a;border-bottom:4px solid #c99a3b}
+.wrap{width:min(100% - 2rem,53.125rem);margin-inline:auto}
+header .wrap{padding-block:1.5rem 1.75rem}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2}
+h1{font-size:clamp(1.85rem,5vw,2.9rem);margin:.45rem 0 0}
+h2{font-size:1.45rem;margin:0 0 .7rem}
+h3{font-size:1.125rem;margin:0 0 .35rem}
+p{margin:0;text-align:justify;hyphens:auto;overflow-wrap:break-word}
+a{color:#603900;text-underline-offset:.18em}
+a:focus-visible{outline:3px solid #603900;outline-offset:3px}
+main{padding-block:1.5rem 2rem}
+.lead,.cards a,.empty{background:#fff0cf;border:1px solid #c99a3b;border-radius:.45rem;padding:.85rem 1rem}
+section{margin-block:1.5rem}
+.cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem;margin:0}
+.cards a{display:block;height:100%}
+.cards p{color:#17130e}
+footer{border-top:1px solid #c99a3b;padding-block:1rem}
+footer nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem}
 </style>
 </head>
-
 <body>
-
-<header>
-    <h1>Félkarú Rabló</h1>
-    <p>Politika, közélet és társadalmi visszásságok</p>
-</header>
-
-<main class="container">
-
-    <a class="back" href="index.html">← Vissza a főoldalra</a>
-
-    <div class="category">Rovat</div>
-
-    <h2>Influenszerek</h2>
-
-    <p class="intro">
-      Influenszerek és propagandisták mindegyik oldalról
-    </p>
-
-    <div class="section-line"></div>
-
-    <section class="articles">
-
-        <a class="card" href="tuzson.html">
-            <div class="card-category">Politika · Közélet</div>
-            <h3>Nem volt fideszes áldozat</h3>
-            <p>
-                Közéleti történet és politikai felelősség:
-                egy ügy, amelyben érdemes megvizsgálni a nyilatkozatokat
-                és a mögöttük húzódó összefüggéseket.
-            </p>
-            <span class="read-more">Cikk elolvasása →</span>
-        </a>
-
-        <a class="card" href="dezse.html">
-            <div class="card-category">Politika · Vélemény</div>
-            <h3>Nem így képzeltem</h3>
-            <p>
-                Ki a hibás, ha nem tudunk lakást venni?
-                Egy közéleti monológ és a politikai felelősség kérdése.
-            </p>
-            <span class="read-more">Cikk elolvasása →</span>
-        </a>
-
-    </section>
-
+<header><div class="wrap"><a href="index.html">Félkarú Rabló</a><h1>Influenszerek</h1></div></header>
+<main class="wrap">
+  <p class="lead">Tartalomkészítők, fizetett együttműködések és politikai kampányok a közösségi médiában. A rovat azt vizsgálja, hogyan találkozik a személyes megszólalás, a hirdetés és a közéleti befolyás.</p>
+  <section aria-labelledby="cikkek">
+    <h2 id="cikkek">Cikkek a rovatban</h2>
+    <p class="empty">Ebben a rovatban egyelőre nincs cikk. A legújabb írásokat a <a href="index.html#hirek">főoldal hírei</a> között találod.</p>
+  </section>
 </main>
-
-<footer>
-    <a href="rolunk.html">Rólunk</a>
-    <a href="kapcsolat.html">Kapcsolat</a>
-    <a href="adatvedelem.html">Adatvédelem</a>
-    <a href="disclaimer.html">Disclaimer</a>
-    <a href="felhasznalasi-feltetelek.html">Felhasználási feltételek</a>
-</footer>
-
+<footer><nav class="wrap" aria-label="Főoldali rovatok">
+  <a href="index.html">Főoldal</a>
+  <a href="index.html#rovatok">Összes téma</a>
+  <a href="index.html#velemeny">Vélemény és jegyzetek</a>
+</nav></footer>
 </body>
 </html>
