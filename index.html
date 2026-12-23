@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="hu">
 <head>
@@ -235,6 +234,34 @@ footer {
     hyphens: auto;
     overflow-wrap: break-word;
 }
+
+/* Cloudflare-ellenőrző: a láblécben, középre rendezve */
+.footer-verification {
+    width: min(100%, 360px);
+    margin: 24px auto 0;
+    padding-top: 16px;
+    border-top: 1px solid #c99a3b;
+}
+
+.footer-verification h2 {
+    margin: 0 0 10px;
+    font: 600 14px/1.4 Calibri, Arial, sans-serif;
+    color: #51442e;
+}
+
+.verification-widget {
+    display: flex;
+    justify-content: center;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+@media (max-width: 340px) {
+    footer {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
 </style>
 </head>
 
@@ -333,13 +360,6 @@ footer {
         <p id="hirek-ures" hidden>Hamarosan itt jelennek meg a hírek és tudósítások.</p>
 
     </section>
-
-    <!-- CLOUDFLARE TURNSTILE CAPTCHA -->
-
-    <div class="cf-turnstile"
-         data-sitekey="0x4AAAAAAG8cSu1ObDuVU3OP"
-         data-language="hu">
-    </div>
 
     <section class="front-section opinion" id="velemeny" aria-labelledby="velemeny-cim">
 
@@ -444,6 +464,16 @@ footer {
         <a href="kapcsolat.html">Kapcsolat</a>
         <a href="adatvedelem.html">Adatvédelmi tájékoztató</a>
         <a href="disclaimer.html">Jogi nyilatkozat</a>
+    </div>
+
+    <div class="footer-verification" aria-labelledby="verification-title">
+        <h2 id="verification-title">Biztonsági ellenőrzés</h2>
+        <div class="verification-widget">
+            <div class="cf-turnstile"
+                     data-sitekey="0x4AAAAAAG8cSu1ObDuVU3OP"
+                     data-language="hu">
+                </div>
+        </div>
     </div>
 
 </footer>
