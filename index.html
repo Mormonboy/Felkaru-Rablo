@@ -262,6 +262,21 @@ footer {
         padding-right: 10px;
     }
 }
+
+/* Képes cikk-kártyák: csak hírek és vélemények, nem a rovatmenü. */
+.card.has-thumb { padding-top: 0; overflow: hidden; }
+.card-visual { position: relative; margin: 0 -25px 9px; aspect-ratio: 16 / 9; overflow: hidden; background: #e7d5ad; box-shadow: inset 0 -1px 0 #e4c47d; }
+.card-image { display:block; width:100%; height:100%; object-fit:cover; object-position:center 42%; }
+.thumb-contain .card-image { object-fit:contain; object-position:center; }
+.card-credit { display:block; margin:0 0 8px; color:#5f503a; font-size:11px; line-height:1.35; overflow-wrap:anywhere; text-align:left; }
+.image-credits {margin-top:42px;border:1px solid #e6c77e;border-radius:6px;padding:14px 18px;background:#fff0cf;color:#403522;}
+.image-credits summary {font-weight:bold;cursor:pointer;font-size:16px;}
+.image-credits p {margin:10px 0;line-height:1.5;text-align:justify;hyphens:auto;}
+.image-credits ol {margin:12px 0 0;padding-left:22px;}
+.image-credits li {margin:8px 0;line-height:1.5;overflow-wrap:anywhere;font-size:14px;}
+.image-credits a {color:#62400e;text-underline-offset:2px;}
+@media (max-width:600px) {.card.has-thumb {padding:0 18px 20px;} .card-visual {margin-left:-18px;margin-right:-18px;} .card-credit {font-size:11px;} }
+
 </style>
 </head>
 
@@ -296,276 +311,464 @@ footer {
 
             <!-- ÚJ HÍRKÁRTYÁK HELYE -->
 
-            <a class="card" href="2026-12-29-szabolcsi-alma-centrum-unios-tamogatas.html">
+            <a class="card has-thumb" href="2026-12-29-szabolcsi-alma-centrum-unios-tamogatas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/university-of-debrecen-main-building.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/University_of_Debrecen_-_Main_building.jpg/960px-University_of_Debrecen_-_Main_building.jpg" alt="Debreceni Egyetem főépülete, 2005" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Debreceni Egyetem főépülete, 2005 · Horváth Árpád · CC BY-SA 2.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>A Debreceni Egyetem fizethette vissza az almacentrum 1,35 milliárdos támogatását: mit mutatnak a hatósági iratok?</h3>
                 <p>A 24.hu szerint a Debreceni Egyetem rendezte a Szabolcsi Alma Centrum visszakövetelt támogatását. Az ÁSZ és az Integritás Hatóság iratai segítenek megérteni, hogyan jutott idáig a beruházás.</p>
             </a>
 
-            <a class="card" href="2026-12-29-stofa-gyorgy-moszkva-kiadatasi-letartoztatas.html">
+            <a class="card has-thumb" href="2026-12-29-stofa-gyorgy-moszkva-kiadatasi-letartoztatas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/a-magyar-nemzeti-bank-epulete-budapest1.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/A_Magyar_Nemzeti_Bank_%C3%A9p%C3%BClete_Budapest1.jpg/960px-A_Magyar_Nemzeti_Bank_%C3%A9p%C3%BClete_Budapest1.jpg" alt="MNB-székház, 2019; nem a fogvatartás helyszíne" width="960" height="541" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: MNB-székház, 2019; nem a fogvatartás helyszíne · 12akd · CC BY-SA 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Júniusig hosszabbították meg Stofa György letartóztatását Moszkvában, a kiadatásról nincs nyilvános döntés</h3>
                 <p>A moszkvai bíróság 2027. június 9-ig meghosszabbította az Optima volt vezetőjének letartóztatását. Mit jelent ez, és hol tart az MNB-ügy?</p>
             </a>
 
-            <a class="card" href="2026-12-29-bajcsy-zsilinszky-korhaz-meningococcus-nyomozas.html">
+            <a class="card has-thumb" href="2026-12-29-bajcsy-zsilinszky-korhaz-meningococcus-nyomozas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/bajcsy-korhaz.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bajcsy-korhaz.jpg/960px-Bajcsy-korhaz.jpg" alt="Bajcsy-Zsilinszky Kórház, 2010; nem a haláleset idején" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Bajcsy-Zsilinszky Kórház, 2010; nem a haláleset idején · Czimmy · CC BY-SA 3.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Meningococcus-fertőzést találtak a Bajcsy-kórházban elhunyt nőnél, de az ellátást tovább vizsgálják</h3>
                 <p>A Bajcsy-Zsilinszky Kórházban meghalt beteg boncolása meningococcus-fertőzést mutatott ki. A rendőrség tanúkat hallgat ki; az ellátás körülményei továbbra sem tisztázottak.</p>
             </a>
 
-            <a class="card" href="2026-12-29-balaton-valtoztatasi-tilalom-784-ingatlan.html">
+            <a class="card has-thumb" href="2026-12-29-balaton-valtoztatasi-tilalom-784-ingatlan.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/balaton-view-from-tihany.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Balaton_view_from_Tihany.jpg/960px-Balaton_view_from_Tihany.jpg" alt="Balaton Tihanyból, 2010; nem a kijelölt telkek" width="960" height="719" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Balaton Tihanyból, 2010; nem a kijelölt telkek · Jarba · CC BY 3.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Három évre is megállhat a beépítés 784 balatoni ingatlanon: mit jelent az új tilalom?</h3>
                 <p>December 29-től 784 helyrajzi szám szerint felsorolt balatoni földrészleten változtatási tilalom érvényes. Mi tilos, milyen kivételek maradnak és mikor jön az új vízparti szabályozás?</p>
             </a>
 
-            <a class="card" href="2026-12-29-wekerle-plusz-lakastakarek-2027-feltetelek.html">
+            <a class="card has-thumb" href="2026-12-29-wekerle-plusz-lakastakarek-2027-feltetelek.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/rakoskereszturi-lakotelep.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/R%C3%A1koskereszt%C3%BAri_lak%C3%B3telep.jpg/960px-R%C3%A1koskereszt%C3%BAri_lak%C3%B3telep.jpg" alt="Rákoskeresztúri lakótelep, 2012; nem programrésztvevők" width="960" height="638" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Rákoskeresztúri lakótelep, 2012; nem programrésztvevők · Vince · CC BY-SA 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Hét tudnivaló az új Wekerle Plusz lakástakarékról: akár 1,8 millió forint állami támogatás tíz év alatt</h3>
                 <p>December 28-án kihirdették a 2027 januárjától induló Wekerle Plusz lakástakarék szabályait. Mennyi befizetés kell a támogatáshoz, milyen célokra költhető a pénz, és mikor veszhetnek el a kedvezmények?</p>
             </a>
 
 
-            <a class="card" href="2026-12-28-szegedi-stadion-allami-tamogatas-elszamolas.html">
+            <a class="card has-thumb" href="2026-12-28-szegedi-stadion-allami-tamogatas-elszamolas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/stadion.svg" data-fallback="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjU2MyIgdmlld0JveD0iMCAwIDEwMDAgNTYzIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSI1NjMiIGZpbGw9IiMxOTJkMzEiLz48cGF0aCBkPSJNMCA0NjRMMTAwMCAxMTMiIHN0cm9rZT0iI2RjYWM1MCIgb3BhY2l0eT0iLjE4IiBzdHJva2Utd2lkdGg9IjE1NSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDc1IDcwKSI+PHJlY3QgeD0iMjIiIHk9IjEyIiB3aWR0aD0iODExIiBoZWlnaHQ9IjM4NyIgcng9IjExMiIgZmlsbD0iI2E1YTg5YSIgc3Ryb2tlPSIjZTlkY2MwIiBzdHJva2Utd2lkdGg9IjUiLz48cmVjdCB4PSI2NSIgeT0iNTUiIHdpZHRoPSI3MjUiIGhlaWdodD0iMzAxIiByeD0iODMiIGZpbGw9IiNlMWM5OGUiLz48cmVjdCB4PSIxMTIiIHk9Ijk1IiB3aWR0aD0iNjMxIiBoZWlnaHQ9IjIxOSIgcng9IjM5IiBmaWxsPSIjNDQ2YzU5IiBzdHJva2U9IiNmNmYwZDciIHN0cm9rZS13aWR0aD0iOCIvPjxwYXRoIGQ9Ik00MjcgOThWMzEyTTEyMCAxNTlIMjI1VjI1MEgxMjBNNzM1IDE1OUg2MzBWMjUwSDczNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjZmMGQ3IiBzdHJva2Utd2lkdGg9IjQiLz48Y2lyY2xlIGN4PSI0MjciIGN5PSIyMDUiIHI9IjUyIiBzdHJva2U9IiNmNmYwZDciIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIvPjxnIGZpbGw9IiNlYWNiODUiPjxjaXJjbGUgY3g9IjgwNCIgY3k9IjMwNCIgcj0iNjUiIHN0cm9rZT0iIzVkNDYyMyIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iODA0IiBjeT0iMzA0IiByPSI0OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk3YTM1IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI4MDQiIHk9IjMyMCIgZm9udC1zaXplPSI0NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzVkNDYyMyIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iYm9sZCI+RnQ8L3RleHQ+PC9nPjwvZz48dGV4dCB4PSI3MCIgeT0iNTIwIiBmb250LWZhbWlseT0iR2VvcmdpYSIgZm9udC1zaXplPSIyNiIgZmlsbD0iI2YzZTVjNCIgbGV0dGVyLXNwYWNpbmc9IjMiPlNQT1JUQkVSVUjDgVrDgVMgwrcgSUxMVVNaVFLDgUNJw5M8L3RleHQ+PC9zdmc+" alt="Stadion és elszámolás – grafikai illusztráció" width="1000" height="563" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Saját illusztráció: Stadion és elszámolás – grafikai illusztráció · Félkarú Rabló számára készült grafika · Szabadon felhasználható</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Hét évvel az avatás után is vizsgálják a szegedi sportközpont milliárdos elszámolását</h3>
                 <p>Új költségtervek váltak ismertté a Szent Gellért Fórum beruházásáról. A stadionra 6,96 milliárdot, a szállásépületre 2,08 milliárdot terveztek 2019-ben, de a végleges elszámolás még nem nyilvános.</p>
             </a>
 
-            <a class="card" href="2026-12-28-dancso-peter-gvh-reklamjeloles-birsag.html">
+            <a class="card has-thumb" href="2026-12-28-dancso-peter-gvh-reklamjeloles-birsag.html">
+                <div class="card-visual thumb-contain">
+                    <img class="card-image" src="kepek/dancso-peter-2015.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Dancs%C3%B3_P%C3%A9ter_2015.jpg/960px-Dancs%C3%B3_P%C3%A9ter_2015.jpg" alt="Dancsó Péter, 2015" width="960" height="960" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Dancsó Péter, 2015 · Pátzay Ádám - Dancsó Péter · CC BY-SA 3.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Közel kétmillió forintnyi bírság Dancsó Péter reklámjai miatt: a saját márkát is jelölni kell</h3>
                 <p>A GVH lezárta Dancsó Péter reklámozási gyakorlatának vizsgálatát: három vállalkozás összesen 1,943 millió forint bírságot kapott. Mit jelent a döntés az influenszerek számára?</p>
             </a>
 
-            <a class="card" href="2026-12-28-paks-duna-vizallas-hatosagi-eljaras.html">
+            <a class="card has-thumb" href="2026-12-28-paks-duna-vizallas-hatosagi-eljaras.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/paksi-atomeromu.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Paksi_atomer%C5%91m%C5%B1.JPG/960px-Paksi_atomer%C5%91m%C5%B1.JPG" alt="Paksi atomerőmű, archív látkép" width="960" height="661" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Paksi atomerőmű, archív látkép · Barna Rovács (Rovibroni) · CC BY-SA 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>A Duna vízjárása miatt Paks II. is hatósági vizsgálat alá került: mit tudni a két erőmű jövőjéről?</h3>
                 <p>A nyári kisvíz miatt a működő és az épülő paksi atomerőmű hűtését is vizsgálják. Mit igazolnak a hatósági és vízügyi adatok, és miről nincs még döntés?</p>
             </a>
 
-            <a class="card" href="2026-12-28-szerbia-elnokvalasztas-saicic.html">
+            <a class="card has-thumb" href="2026-12-28-szerbia-elnokvalasztas-saicic.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/belgrade-house-of-the-national-assembly-of-the-republic-of-serbia-556646.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Belgrade_-_House_of_the_National_Assembly_of_the_Republic_of_Serbia_%2855664682536%29.jpg/960px-Belgrade_-_House_of_the_National_Assembly_of_the_Republic_of_Serbia_%2855664682536%29.jpg" alt="Szerb parlament, Belgrád, 2026. november" width="960" height="480" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Szerb parlament, Belgrád, 2026. november · Jorge Franganillo · CC BY 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Vegyészprofesszor nyerte a szerb elnökválasztást: mi következik az Egyetemista Lista győzelme után?</h3>
                 <p>Radomir Saičić csaknem 85 százalékot szerzett a szerb elnökválasztás részeredményei szerint. A részvétel alig egyharmados, az új kormány még nem alakult meg.</p>
             </a>
 
-            <a class="card" href="2026-12-28-vagyonado-2027-nav-hataridok-alkotmanybirosag.html">
+            <a class="card has-thumb" href="2026-12-28-vagyonado-2027-nav-hataridok-alkotmanybirosag.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/nav-eszak-budapesti-ado-es-vamigazgatosaga.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/NAV_%C3%89szak-budapesti_Ad%C3%B3-_%C3%A9s_V%C3%A1migazgat%C3%B3s%C3%A1ga.jpg/960px-NAV_%C3%89szak-budapesti_Ad%C3%B3-_%C3%A9s_V%C3%A1migazgat%C3%B3s%C3%A1ga.jpg" alt="A NAV észak-budapesti igazgatósága, 2019" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: A NAV észak-budapesti igazgatósága, 2019 · 12akd · CC BY-SA 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Mikor kell fizetni az új vagyonadót? Öt kérdés a NAV útmutatója és a Fidesz indítványa nyomán</h3>
                 <p>December 31-én hatályba lép a vagyonadóról szóló törvény. A NAV közzétette az első teendőket, az ellenzéki Fidesz–KDNP pedig alkotmányossági felülvizsgálatot kezdeményezett. Mutatjuk a küszöböket, határidőket és a vitatott szabályokat.</p>
             </a>
-            <a class="card" href="2026-12-28-ot-parlamenti-botrany-a-magyar-tortenelembol.html">
+            <a class="card has-thumb" href="2026-12-28-ot-parlamenti-botrany-a-magyar-tortenelembol.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/the-storming-of-the-gallery-by-the-united-opposition-parties-before-the-.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_storming_of_the_gallery_by_the_united_opposition_parties_before_the_opening_of_the_session_%28Budapest%2C_December_1904%29.jpg/960px-The_storming_of_the_gallery_by_the_united_opposition_parties_before_the_opening_of_the_session_%28Budapest%2C_December_1904%29.jpg" alt="Korabeli sajtórajz, 1904. december 22." width="960" height="799" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Korabeli illusztráció: Korabeli sajtórajz, 1904. december 22. · Ismeretlen alkotó, Das interessante Blatt · Közkincs</span>
                 <span class="card-label">Összeállítás</span>
                 <h3>Széttört bútorok, verekedés és füst: öt kirívó eset a magyar parlament történetéből</h3>
                 <p>A zsebkendőszavazástól a 2025-ös füstgyertyás tiltakozásig: öt dokumentált eset, amikor a magyar parlamentben félbeszakadt vagy rendkívüli módon zajlott a politikai vita.</p>
             </a>
-            <a class="card" href="2026-12-27-mad-boraszat-olaf-tamogatas.html">
+            <a class="card has-thumb" href="2026-12-27-mad-boraszat-olaf-tamogatas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/tokaj-hetszolo-vineyard.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tokaj_Hetszolo_vineyard.jpg/960px-Tokaj_Hetszolo_vineyard.jpg" alt="Tokaji Hétszőlő, 2007; nem a vizsgált mádi borászat" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Tokaji Hétszőlő, 2007; nem a vizsgált mádi borászat · Jerzy Kociatkiewicz from Colchester, United Kingdom · CC BY-SA 2.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Hadházy szerint az OLAF lezárta a mádi borászat vizsgálatát: mit mutat a 131 milliós kincstári döntés?</h3>
                 <p>Hadházy Ákos 170 milliós OLAF-ajánlásról számolt be. A nyilvánosságra hozott kincstári iratból kiderül, miért követelnek vissza 131,2 millió forintot a mádi borászati beruházás kedvezményezettjétől.</p>
             </a>
 
-            <a class="card" href="2026-12-27-debrecen-kozlekedesi-kiemelt-beruhazasok.html">
+            <a class="card has-thumb" href="2026-12-27-debrecen-kozlekedesi-kiemelt-beruhazasok.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/debrecen-vasutallomas.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Debrecen_vasutallomas.jpg/960px-Debrecen_vasutallomas.jpg" alt="Debreceni Nagyállomás, 2008" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Debreceni Nagyállomás, 2008 · Tanár · CC BY-SA 3.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Kiemelt státuszt kapott több debreceni közlekedési fejlesztés, de a pénzről külön kell dönteni</h3>
                 <p>A Nagyállomás, a repülőtér, az 1-es villamos és több közúti fejlesztés is szerepel a decemberi kormányrendeletben. Mit jelent a kiemelt státusz Debrecen számára?</p>
             </a>
 
-            <a class="card" href="2026-12-27-facebook-magyar-kozonseg-2026.html">
+            <a class="card has-thumb" href="2026-12-27-facebook-magyar-kozonseg-2026.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/scrolling-on-phone.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Scrolling_on_phone.jpg/960px-Scrolling_on_phone.jpg" alt="Okostelefonos hírolvasás, 2015" width="960" height="540" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Okostelefonos hírolvasás, 2015 · Japanexperterna.se · CC BY-SA 2.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Közel nyolcszázezerrel nőtt egy év alatt a Facebook napi magyar közönsége</h3>
                 <p>A Facebook mobilalkalmazását 2026 novemberében naponta több mint négymillióan használták Magyarországon. Mit mutatnak az adatok a hírfogyasztásról és a közéleti tájékozódásról?</p>
             </a>
 
-            <a class="card" href="2026-12-27-lannert-judit-adathalaszat-kibercsalas.html">
+            <a class="card has-thumb" href="2026-12-27-lannert-judit-adathalaszat-kibercsalas.html">
+                <div class="card-visual thumb-contain">
+                    <img class="card-image" src="kepek/locked-cartoon-laptop.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Locked_Cartoon_Laptop.svg/960px-Locked_Cartoon_Laptop.svg.png" alt="Lezárt laptop – kiberbiztonsági illusztráció" width="960" height="793" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Lezárt laptop – kiberbiztonsági illusztráció · Free Clip Art · CC BY-SA 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Miniszter nevében kértek pénzt: mit árul el az eset az online csalások veszélyeiről?</h3>
                 <p>Az oktatási tárca feljelentésről számolt be. A jegybank adatai szerint a vállalatokat érintő átutalásos visszaélések értéke nőtt; így ismerhetők fel a gyanús kérések.</p>
             </a>
 
-            <a class="card" href="2026-12-27-nyugtaadas-2027-nav-hataridok.html">
+            <a class="card has-thumb" href="2026-12-27-nyugtaadas-2027-nav-hataridok.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/cashier-handing-receipt.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Cashier_handing_receipt.jpg/960px-Cashier_handing_receipt.jpg" alt="Nyugta átadása New Yorkban, 2025; illusztráció" width="960" height="676" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Nyugta átadása New Yorkban, 2025; illusztráció · Tessa Bury · CC BY 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Hét nap a nyugták jelentésére: mi változik 2027 januárjától a vállalkozóknál?</h3>
                 <p>December 31-én lejár a nyugtaadat-szolgáltatás türelmi ideje. Mikor kell adatot küldeni, meddig használható a hagyományos pénztárgép, és mit jelent az e-nyugta?</p>
             </a>
-            <a class="card" href="2026-12-26-koltsegvetes-hiany-eu-ajanlas.html">
+            <a class="card has-thumb" href="2026-12-26-koltsegvetes-hiany-eu-ajanlas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/analyzing-financial-data-5099605109.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Analyzing_Financial_Data_%285099605109%29.jpg/960px-Analyzing_Financial_Data_%285099605109%29.jpg" alt="Pénzügyi számítás, 2010; illusztráció" width="960" height="640" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Pénzügyi számítás, 2010; illusztráció · Dave Dugdale from Superior, USA · CC BY-SA 2.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Népszerűtlen döntéseket említett a kormányfő: mit mutatnak a 2027-es hiányszámok?</h3>
                 <p>Magyar Péter karácsonyi interjúja után a kihirdetett költségvetés, az MNB előrejelzése és az Európai Bizottság új javaslata alapján vizsgáljuk a magyar államháztartás kilátásait.</p>
             </a>
 
-            <a class="card" href="2026-12-26-szlovakia-magyar-iskolak.html">
+            <a class="card has-thumb" href="2026-12-26-szlovakia-magyar-iskolak.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/vambery-armin-gimnazium-dunaszerdahely.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/V%C3%A1mb%C3%A9ry_%C3%81rmin_Gimn%C3%A1zium%2C_Dunaszerdahely.jpg/960px-V%C3%A1mb%C3%A9ry_%C3%81rmin_Gimn%C3%A1zium%2C_Dunaszerdahely.jpg" alt="Vámbéry Ármin Gimnázium, Dunaszerdahely, 2019; nem bezárási döntés" width="960" height="639" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Vámbéry Ármin Gimnázium, Dunaszerdahely, 2019; nem bezárási döntés · Spravy · CC BY-SA 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Nem jelent automatikus bezárást az új szlovák oktatási törvény, de száz magyar iskolát is érinthet</h3>
                 <p>December 23-án kihirdették a szlovák oktatási törvény módosítását. Mit jelentenek az új osztálylétszámok, a kivételek és a többéves átmenet a magyar iskoláknak?</p>
             </a>
 
-            <a class="card" href="2026-12-26-etele-plaza-tulajdonosvaltas.html">
+            <a class="card has-thumb" href="2026-12-26-etele-plaza-tulajdonosvaltas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/etele-plaza-4.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Etele_Plaza_%284%29.jpg/960px-Etele_Plaza_%284%29.jpg" alt="Etele Plaza, 2021" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Etele Plaza, 2021 · Elekes Andor · CC BY-SA 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Új tulajdonostárs érkezhet az Etele Plazába: mit jelent a 300 millió eurós értékelés?</h3>
                 <p>Az izraeli BIG Shopping Centers az Etele Plaza felét szerezné meg. Bemutatjuk a tervezett ügylet pénzügyi hátterét és a magyar ingatlanpiaci összefüggéseket.</p>
             </a>
 
-            <a class="card" href="2026-12-26-cigandi-tarozo-vizmegtartas.html">
+            <a class="card has-thumb" href="2026-12-26-cigandi-tarozo-vizmegtartas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/flood-protection-embankment-on-the-tisza-river-at-cigand.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Flood_protection_embankment_on_the_Tisza_river_at_Cig%C3%A1nd.jpg/960px-Flood_protection_embankment_on_the_Tisza_river_at_Cig%C3%A1nd.jpg" alt="Tiszai árvízvédelmi töltés Cigánd közelében, 2021; nem a mostani vízbeeresztés" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Tiszai árvízvédelmi töltés Cigánd közelében, 2021; nem a mostani vízbeeresztés · Szilas · CC BY-SA 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Karácsonykor ismét vizet engedtek a cigándi tározóba: mi múlik a téli vízmegtartáson?</h3>
                 <p>A cigándi tározó újbóli megnyitása mintegy másfél millió köbméter víz megtartását célozza. Bemutatjuk a létesítmény történetét és az aszály elleni intézkedések mérhetőségét.</p>
             </a>
 
-            <a class="card" href="2026-12-26-szilard-tibor-mtv-mediahaboru.html">
+            <a class="card has-thumb" href="2026-12-26-szilard-tibor-mtv-mediahaboru.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/mtv-szekhaz.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/MTV-sz%C3%A9kh%C3%A1z.jpg/960px-MTV-sz%C3%A9kh%C3%A1z.jpg" alt="A Magyar Televízió egykori Szabadság téri székháza, 2008" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: A Magyar Televízió egykori Szabadság téri székháza, 2008 · Biki · CC BY-SA 3.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Elhunyt Szilárd Tibor: a közgazdász, aki az első médiaháború idején vezette a televíziót</h3>
                 <p>86 évesen meghalt Szilárd Tibor, az MTV volt gazdasági igazgatója. Pályája felidézi a rendszerváltás utáni közmédia vezetési és finanszírozási válságát.</p>
             </a>
-            <a class="card" href="2026-12-25-naih-kulugy-kozadatok.html">
+            <a class="card has-thumb" href="2026-12-25-naih-kulugy-kozadatok.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/fo-utca-81-bem-rakpart-feloli-oldal-budapest-2021.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/F%C5%91_utca_81%2C_Bem_rakpart_fel%C5%91li_oldal%2C_Budapest_2021.jpg/960px-F%C5%91_utca_81%2C_Bem_rakpart_fel%C5%91li_oldal%2C_Budapest_2021.jpg" alt="Külügyminisztérium, Bem rakpart, 2021" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Külügyminisztérium, Bem rakpart, 2021 · August Dominus · CC BY-SA 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Nem elég a keretmegállapodás: közel 900 millió forintnyi szerződés adatai miatt vesztett pert a külügy</h3>
                 <p>A NAIH 2026-os év végi mérlege szerint a külügy jogerősen elvesztette az utazási és üzemanyag-beszerzések adatainak közzétételével kapcsolatos pert. Idén 979 szervezetet ellenőriztek.</p>
             </a>
 
-            <a class="card" href="2026-12-25-bajcsy-surgossegi-vizsgalat.html">
+            <a class="card has-thumb" href="2026-12-25-bajcsy-surgossegi-vizsgalat.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/bajcsy-korhaz.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bajcsy-korhaz.jpg/960px-Bajcsy-korhaz.jpg" alt="Bajcsy-Zsilinszky Kórház, 2010; nem a haláleset idején" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Bajcsy-Zsilinszky Kórház, 2010; nem a haláleset idején · Czimmy · CC BY-SA 3.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>A Bajcsy-kórházban történt haláleset után a mentést és a sürgősségi ellátást is vizsgálják</h3>
                 <p>A 47 éves nő halála után a mentési láncban és a sürgősségi ellátásban is hibákat jelzett az egészségügyi miniszter. Mit tudunk, és mi vár még tisztázásra?</p>
             </a>
 
-            <a class="card" href="2026-12-25-vendegmunkas-kvota-2027.html">
+            <a class="card has-thumb" href="2026-12-25-vendegmunkas-kvota-2027.html">
+                <div class="card-visual thumb-contain">
+                    <img class="card-image" src="kepek/machine-works-on-production-line-with-parts.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Machine_works_on_production_line_with_parts.jpg/960px-Machine_works_on_production_line_with_parts.jpg" alt="Ipari gyártósor, 2026; nem konkrét magyar munkáltató" width="667" height="1000" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Ipari gyártósor, 2026; nem konkrét magyar munkáltató · Shixart1985 · CC BY 2.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Tízezerre szűkül két munkavállalási engedély kerete: kiket érint a változás?</h3>
                 <p>Januártól 35 ezerről 10 ezerre csökken két munkavállalási célú tartózkodási engedély éves kerete. Mit jelent a döntés a magyar és külföldi dolgozóknak?</p>
             </a>
 
-            <a class="card" href="2026-12-25-honvedek-jogallasa-egyeztetes.html">
+            <a class="card has-thumb" href="2026-12-25-honvedek-jogallasa-egyeztetes.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/ludovika-main-building-e-mid-part-orczy-garden-budapest-district-viii.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ludovika._Main_building_%28E%29._Mid_part._-_Orczy_garden%2C_Budapest_District_VIII.JPG/960px-Ludovika._Main_building_%28E%29._Mid_part._-_Orczy_garden%2C_Budapest_District_VIII.JPG" alt="A Ludovika főépülete, 2015; a honvédtiszti képzés történeti helyszíne" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: A Ludovika főépülete, 2015; a honvédtiszti képzés történeti helyszíne · Globetrotter19 · CC BY-SA 3.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Négy munkanap jut a katonák jogállásának véleményezésére, hosszabb egyeztetést kér a HÉSZ</h3>
                 <p>December 31-ig véleményezhető a honvédek jogállásának tervezett módosítása. Új bérrendszer, pályazárási feltételek és a HÉSZ kifogásai.</p>
             </a>
 
-            <a class="card" href="2026-12-25-banki-dijak-illetek-2027.html">
+            <a class="card has-thumb" href="2026-12-25-banki-dijak-illetek-2027.html">
+                <div class="card-visual thumb-contain">
+                    <img class="card-image" src="kepek/otp-bank-atm-2017-hungexpo.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/OTP_Bank_ATM%2C_2017_Hungexpo.jpg/960px-OTP_Bank_ATM%2C_2017_Hungexpo.jpg" alt="Bankautomata, Hungexpo, 2017; illusztráció" width="750" height="1000" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Bankautomata, Hungexpo, 2017; illusztráció · Globetrotter19 · CC BY-SA 3.0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Öt kérdés a jövő évi bankolásról: mikor fizetünk kevesebbet, és mikor többet?</h3>
                 <p>A Bankszövetség 1,7 százalékos lehetséges indexálásról beszélt; januártól módosul a tranzakciós illeték. Öt kérdés a lakossági díjakról.</p>
             </a>
-            <a class="card" href="2026-12-25-marine-le-pen-eloretorese.html">
+            <a class="card has-thumb" href="2026-12-25-marine-le-pen-eloretorese.html">
+                <div class="card-visual thumb-contain">
+                    <img class="card-image" src="kepek/marine-le-pen-a-mormant-sur-vernisson-le-9-juin-2025.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/1/1e/Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg" alt="Marine Le Pen, 2025. június 9." width="756" height="1000" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Marine Le Pen, 2025. június 9. · Vox España · CC0</span>
                 <span class="card-label">Hírmagyarázat</span>
                 <h3>Miért került Marine Le Pen ilyen közel az Élysée-palotához?</h3>
                 <p>Marine Le Pen tartós előnye a francia elnökválasztás felméréseiben: választási eredmények, megélhetési gondok, a riválisok megosztottsága és a jelöltség jogi akadályai.</p>
             </a>
-            <a class="card" href="2026-12-24-europai-ugyeszseg-kihirdetes.html">
+            <a class="card has-thumb" href="2026-12-24-europai-ugyeszseg-kihirdetes.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/eppo-luxembourg-01.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/EPPO_Luxembourg_01.jpg/960px-EPPO_Luxembourg_01.jpg" alt="Az Európai Ügyészség luxemburgi jelzése, 2026. szeptember" width="960" height="640" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Az Európai Ügyészség luxemburgi jelzése, 2026. szeptember · FrDr · CC BY-SA 4.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Kihirdették az Európai Ügyészség magyarországi működését előkészítő törvényt</h3>
                 <p>December 23-án megjelent az Európai Ügyészség magyar hivataláról szóló törvény. A pályázatok és a kinevezések még hátravannak.</p>
             </a>
 
-            <a class="card" href="2026-12-24-gvh-atalakitas-vezetes.html">
+            <a class="card has-thumb" href="2026-12-24-gvh-atalakitas-vezetes.html">
+                <div class="card-visual thumb-contain">
+                    <img class="card-image" src="kepek/gazdasagi-versenyhivatal-logo.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/0/01/Gazdas%C3%A1gi_Versenyhivatal_logo.png" alt="A GVH korábbi logója, 2013" width="800" height="800" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: A GVH korábbi logója, 2013 · Hungarian Competition Authority (GVH, Gazdasági Versenyhivatal) · CC BY-SA 3.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Januártól új vezetés és új irányítási rendszer a Gazdasági Versenyhivatalban</h3>
                 <p>December 23-án kihirdették a GVH átalakításáról szóló törvényt. Január 1-jén megszűnik a jelenlegi elnök és a Versenytanács élén álló elnökhelyettes megbízatása.</p>
             </a>
 
-            <a class="card" href="2026-12-24-kozmedia-sajtoalap-koltsegvetes.html">
+            <a class="card has-thumb" href="2026-12-24-kozmedia-sajtoalap-koltsegvetes.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/kunigunda-strae-64-so-2021-kaszasdulo.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kunigunda_Stra%C3%9Fe_64%2C_SO%2C_2021_Kasz%C3%A1sd%C5%B1l%C5%91.jpg/960px-Kunigunda_Stra%C3%9Fe_64%2C_SO%2C_2021_Kasz%C3%A1sd%C5%B1l%C5%91.jpg" alt="Kunigunda úti tévészékház, 2021" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Kunigunda úti tévészékház, 2021 · Globetrotter19 · CC BY-SA 3.0</span>
                 <span class="card-label">Hír</span>
                 <h3>A közmédia és a Sajtóalap pénzügyei: két új törvény, két eltérő költségvetési év</h3>
                 <p>December 23-án kihirdették a közmédia 2027-es és a Sajtóalap 2026-os költségvetését. Mutatjuk a 99,4 milliárdos keretet, a tartalékok szerepét és a helyi sajtó pályázatát.</p>
             </a>
 
-            <a class="card" href="2026-12-24-gyermekvedelmi-jovateteli-alap.html">
+            <a class="card has-thumb" href="2026-12-24-gyermekvedelmi-jovateteli-alap.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/spielplatz-szabadsagstrasse-2023-csepel.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Spielplatz%2C_Szabads%C3%A1gstrasse%2C_2023_Csepel.jpg/960px-Spielplatz%2C_Szabads%C3%A1gstrasse%2C_2023_Csepel.jpg" alt="Csepeli játszótér, 2023; nem gyermekvédelmi intézmény" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Csepeli játszótér, 2023; nem gyermekvédelmi intézmény · Globetrotter19 · CC BY-SA 3.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Januártól indul a gyermekvédelmi jóvátétel: szolgáltatás járhat, készpénz nem</h3>
                 <p>Kihirdették a gyermekvédelmi jóvátétel szabályait és az új fenntartói központ létrehozását. Mutatjuk, kinek járhat segítség, mit finanszíroz az alap és hol vannak a korlátai.</p>
             </a>
 
-            <a class="card" href="2026-12-24-nyugdijemeles-ot-kerdes.html">
+            <a class="card has-thumb" href="2026-12-24-nyugdijemeles-ot-kerdes.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/calculator-5639214967.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Calculator_%285639214967%29.jpg/960px-Calculator_%285639214967%29.jpg" alt="Számológép, 2011; illusztráció" width="960" height="640" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Számológép, 2011; illusztráció · jakeandlindsay · CC BY 2.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Öt kérdés a 2027. januári nyugdíjemelésről: kinek jár három százaléknál több?</h3>
                 <p>December 23-án kihirdették a 2027. januári nyugdíjemelés rendeletét. A háromszázalékos emelés, a kisnyugdíjak kiegészítése és a rokkantsági ellátás eltérő szabályai öt kérdésben.</p>
             </a>
-            <a class="card" href="2026-12-23-helyreallitasi-alap-unios-utalas.html">
+            <a class="card has-thumb" href="2026-12-23-helyreallitasi-alap-unios-utalas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/banderas-europeas-en-la-comision-europea.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Banderas_europeas_en_la_Comisi%C3%B3n_Europea.jpg/960px-Banderas_europeas_en_la_Comisi%C3%B3n_Europea.jpg" alt="EU-zászlók a Berlaymont előtt, 2007" width="960" height="657" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: EU-zászlók a Berlaymont előtt, 2007 · Amio Cajander · CC BY-SA 2.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Megérkezett 9,08 milliárd euró az uniós helyreállítási alapból: ennyi pénzt kapott Magyarország</h3>
                 <p>Magyarország 9,08 milliárd eurót kapott az uniós helyreállítási alapból. A támogatás és a hitel megoszlása, a visszatartott összeg és az előzmények.</p>
             </a>
 
-            <a class="card" href="2026-12-23-nagy-fribiczer-integritas-hatosag.html">
+            <a class="card has-thumb" href="2026-12-23-nagy-fribiczer-integritas-hatosag.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/banderas-europeas-en-la-comision-europea.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Banderas_europeas_en_la_Comisi%C3%B3n_Europea.jpg/960px-Banderas_europeas_en_la_Comisi%C3%B3n_Europea.jpg" alt="EU-zászlók, 2007; nem az Integritás Hatóság épülete" width="960" height="657" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: EU-zászlók, 2007; nem az Integritás Hatóság épülete · Amio Cajander · CC BY-SA 2.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Hat évre kinevezték Nagy-Fribiczer Gabriellát az Integritás Hatóság elnökhelyettesének</h3>
                 <p>Hat évre nevezték ki Nagy-Fribiczer Gabriellát az Integritás Hatóság elnökhelyettesévé. Bemutatjuk szakmai pályáját és az ellenőrző szerv új feladatait.</p>
             </a>
 
-            <a class="card" href="2026-12-23-parlament-tiszteletdij-hazszabaly.html">
+            <a class="card has-thumb" href="2026-12-23-parlament-tiszteletdij-hazszabaly.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/hungarian-parliament-building-from-across-the-danube-2025-01-11.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg/960px-Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg" alt="Országház, 2025. január" width="960" height="538" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Országház, 2025. január · Kilyann Le Hen · CC BY 4.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Az államfő aláírására vár a parlament működését átalakító törvény</h3>
                 <p>Az államfő elé került az országgyűlési törvény módosítása: változhat a képviselők tiszteletdíja, költségtérítése, felszólalási és részvételi szabályozása.</p>
             </a>
 
-            <a class="card" href="2026-12-23-miskolc-dunaujvaros-tamogatas.html">
+            <a class="card has-thumb" href="2026-12-23-miskolc-dunaujvaros-tamogatas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/cityhallmiskolc01.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/5/50/CityHallMiskolc01.jpg" alt="Miskolci városháza, 2007" width="640" height="515" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Miskolci városháza, 2007 · Szalax · CC BY-SA 3.0</span>
                 <span class="card-label">Hír</span>
                 <h3>11,5 milliárdos állami segítség Miskolcnak és Dunaújvárosnak, de a pénzt vissza kell fizetni</h3>
                 <p>Miskolc 7, Dunaújváros 4,5 milliárd forint visszatérítendő állami támogatást kaphat. Bemutatjuk a feltételeket, a törlesztés ütemezését és a közszolgáltatások finanszírozásának kérdéseit.</p>
             </a>
 
-            <a class="card" href="2026-12-23-felszamolasi-reform-ot-pontban.html">
+            <a class="card has-thumb" href="2026-12-23-felszamolasi-reform-ot-pontban.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/tax-calculator.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tax_calculator.jpg/960px-Tax_calculator.jpg" alt="Számológép, 2016; pénzügyi illusztráció" width="960" height="576" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Számológép, 2016; pénzügyi illusztráció · Joe lope · CC BY-SA 4.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Egyhangú döntés a felszámolás átalakításáról – öt pontban, mi változhat</h3>
                 <p>A felszámolási reform öt pontban: felügyelet, névjegyzék, összeférhetetlenség, vagyonértékelés és vagyonvisszaszerzés. Mit szavazott meg a parlament?</p>
             </a>
-            <a class="card" href="2026-12-22-operahaz-patriota-gala.html">
+            <a class="card has-thumb" href="2026-12-22-operahaz-patriota-gala.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/hungarian-state-opera-house-budapest.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hungarian_State_Opera_House%2C_Budapest.jpg/960px-Hungarian_State_Opera_House%2C_Budapest.jpg" alt="Magyar Állami Operaház, 2013; nem a gála fényképe" width="960" height="640" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Magyar Állami Operaház, 2013; nem a gála fényképe · Slyronit · CC BY-SA 4.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Feljelentés az operaházi gála bérleti díja miatt: mit mutatnak a számok?</h3>
                 <p>A Miniszterelnökség hűtlen kezelés gyanúja miatt tett feljelentést a márciusi operaházi gála ügyében. A kedvezmény mértéke ismert, de a vagyoni hátrány egyelőre nem bizonyított.</p>
             </a>
 
-            <a class="card" href="2026-12-22-kert-attila-kozmedia-atadas.html">
+            <a class="card has-thumb" href="2026-12-22-kert-attila-kozmedia-atadas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/kunigunda-strae-64-so-2021-kaszasdulo.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kunigunda_Stra%C3%9Fe_64%2C_SO%2C_2021_Kasz%C3%A1sd%C5%B1l%C5%91.jpg/960px-Kunigunda_Stra%C3%9Fe_64%2C_SO%2C_2021_Kasz%C3%A1sd%C5%B1l%C5%91.jpg" alt="Kunigunda úti tévészékház, 2021" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Kunigunda úti tévészékház, 2021 · Globetrotter19 · CC BY-SA 3.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Kert Attila átvette a közmédia vezetését, januártól jönnek a döntések</h3>
                 <p>December 21-én megkezdődött a közmédia vezetőváltása. Kert Attila január 4-től tervezi az érdemi átszervezést, az átadás alatt Horváth P. András irányítja a napi működést.</p>
             </a>
 
-            <a class="card" href="2026-12-22-varolista-tobbletmutetek.html">
+            <a class="card has-thumb" href="2026-12-22-varolista-tobbletmutetek.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/wings-laparoscopic-operating-theatre.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Wings_Laparoscopic_operating_theatre.jpg/960px-Wings_Laparoscopic_operating_theatre.jpg" alt="Műtőterem, 2013; nem magyar kórház vagy érintett beteg" width="960" height="640" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Műtőterem, 2013; nem magyar kórház vagy érintett beteg · Dr.jayesh amin · CC BY-SA 3.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Rövidül a várólista, de a műtéti kapacitás még nem követi mindenhol</h3>
                 <p>A december eleji NEAK-elszámolás szerint a 2026-ra tervezett többletbeavatkozások 62 százaléka teljesült. A következő program magasabb műtéti díjjal ösztönöz.</p>
             </a>
 
-            <a class="card" href="2026-12-22-eu-autopiac-elektromos.html">
+            <a class="card has-thumb" href="2026-12-22-eu-autopiac-elektromos.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/bmw-i3-charging-hungary.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/8/8d/BMW_i3_charging_Hungary.jpg" alt="Elektromos autó töltése Budapesten, 2016" width="900" height="600" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Elektromos autó töltése Budapesten, 2016 · Albert Lugosi; feldolgozás: Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Nő a villanyautók száma Magyarországon, de az uniósnál kisebb a részesedésük</h3>
                 <p>Az ACEA január–novemberi adatai szerint 11,5 százalékkal nőtt a magyar újautó-piac, a tisztán elektromos autók részesedése viszont 9,6 százalék.</p>
             </a>
 
-            <a class="card" href="2026-12-22-wekerle-tarsashazi-program.html">
+            <a class="card has-thumb" href="2026-12-22-wekerle-tarsashazi-program.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/rakoskereszturi-lakotelep.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/R%C3%A1koskereszt%C3%BAri_lak%C3%B3telep.jpg/960px-R%C3%A1koskereszt%C3%BAri_lak%C3%B3telep.jpg" alt="Rákoskeresztúri lakótelep, 2012; nem programrésztvevők" width="960" height="638" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Rákoskeresztúri lakótelep, 2012; nem programrésztvevők · Vince · CC BY-SA 4.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Öt kérdés a 273 milliárdos társasházi felújítási programról</h3>
                 <p>December 22-én társadalmi egyeztetésre került a Wekerle Plusz panel- és társasházi program két tervezete. Mit tudni a keretről, a hitelről és a felújítások előkészítéséről?</p>
             </a>
 
-            <a class="card" href="2026-12-21-operahaz-atvilagitas.html">
+            <a class="card has-thumb" href="2026-12-21-operahaz-atvilagitas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/hungarian-state-opera-house-budapest.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hungarian_State_Opera_House%2C_Budapest.jpg/960px-Hungarian_State_Opera_House%2C_Budapest.jpg" alt="Magyar Állami Operaház, 2013" width="960" height="640" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Magyar Állami Operaház, 2013 · Slyronit · CC BY-SA 4.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Mit lehet tudni az Operaház átvilágításából?</h3>
                 <p>A fenntartói vizsgálat beszerzéseket és a szerződésnyilvántartást is kifogásolta. A kivonatból nem állapítható meg minden érintett szerződés és összeg.</p>
             </a>
 
-            <a class="card" href="2026-12-21-mohacsi-duna-hid.html">
+            <a class="card has-thumb" href="2026-12-21-mohacsi-duna-hid.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/mohacs-duna-2024-01.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Moh%C3%A1cs%2C_Duna_2024_01.jpg/960px-Moh%C3%A1cs%2C_Duna_2024_01.jpg" alt="Duna Mohácsnál, 2024; nem a hídépítés fényképe" width="960" height="640" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Duna Mohácsnál, 2024; nem a hídépítés fényképe · Pasztilla aka Attila Terbócs · CC BY-SA 4.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Helyére került a mohácsi Duna-híd egyik ártéri íve</h3>
                 <p>A második ártéri híd ívszerkezete elkészült a miniszter közlése szerint. A korábbi előleg-visszafizetés nem azonos a beruházás teljes megtakarításával.</p>
             </a>
 
-            <a class="card" href="2026-12-21-aszod-idokozi-valasztas.html">
+            <a class="card has-thumb" href="2026-12-21-aszod-idokozi-valasztas.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/20240907-105348-aszod-varoshaza.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/20240907_105348_Asz%C3%B3d_V%C3%A1rosh%C3%A1za.jpg/960px-20240907_105348_Asz%C3%B3d_V%C3%A1rosh%C3%A1za.jpg" alt="Aszódi városháza, 2024" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Aszódi városháza, 2024 · Solymári · CC BY 4.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Pénzes Tiborc Szabolcs nyerte az aszódi időközit</h3>
                 <p>A független Pénzes Tiborc Szabolcs az érvényes szavazatok 69,09 százalékát kapta az aszódi időközi polgármester-választáson.</p>
             </a>
 
-            <a class="card" href="2026-12-21-aranykonvoj-hajdu-vedoje.html">
+            <a class="card has-thumb" href="2026-12-21-aranykonvoj-hajdu-vedoje.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/justitia-szobra-a-kuria-epuleteben.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/8/81/Justitia_szobra_a_K%C3%BAria_%C3%A9p%C3%BClet%C3%A9ben.jpg" alt="Justitia szobra, 2016; az igazságszolgáltatás jelképe" width="943" height="656" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Justitia szobra, 2016; az igazságszolgáltatás jelképe · Duke83 · CC BY-SA 4.0</span>
                 <span class="card-label">Hír</span>
                 <h3>Megszólalt Hajdu János védője az aranykonvojügyben</h3>
                 <p>Hampó Norbert az ATV-ben vitatta védence felelősségét. Az ügyészség korábban jogellenes fogva tartás miatt közölt gyanúsítást a volt TEK-vezetővel.</p>
             </a>
 
-            <a class="card" href="chem.html">
+            <a class="card has-thumb" href="chem.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/chem.svg" data-fallback="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjU2MyIgdmlld0JveD0iMCAwIDEwMDAgNTYzIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSI1NjMiIGZpbGw9IiMxZTI3MzQiLz48Y2lyY2xlIGN4PSI3NjYiIGN5PSIyNTIiIHI9IjI0MiIgZmlsbD0iIzYwNDM0ZiIgb3BhY2l0eT0iLjciLz48ZyBzdHJva2U9IiNkNGI3NzUiIHN0cm9rZS13aWR0aD0iNSIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iLjQ1Ij48cGF0aCBkPSJNOTAgMzkwTDIyMCAxNzBMMzQwIDM0MEw0ODAgMTE5TDY1NiAyODVMODE1IDk4Ii8+PGNpcmNsZSBjeD0iOTAiIGN5PSIzOTAiIHI9IjEyIi8+PGNpcmNsZSBjeD0iMjIwIiBjeT0iMTcwIiByPSIxNiIvPjxjaXJjbGUgY3g9IjM0MCIgY3k9IjM0MCIgcj0iMTIiLz48Y2lyY2xlIGN4PSI0ODAiIGN5PSIxMTkiIHI9IjIwIi8+PGNpcmNsZSBjeD0iNjU2IiBjeT0iMjg1IiByPSIxNSIvPjxjaXJjbGUgY3g9IjgxNSIgY3k9Ijk4IiByPSIxMyIvPjwvZz48cGF0aCBkPSJNMjk5IDExN1EyNjggMTE3IDI2OCAxNTJWMzI5UTI2OCAzNjYgMzA0IDM2NkgzNjdMNDI2IDQyNkw0MjYgMzY2SDc2NFE4MDAgMzY2IDgwMCAzMjlWMTUyUTgwMCAxMTcgNzY0IDExN1oiIGZpbGw9IiNmM2UyYmUiIHN0cm9rZT0iIzk5NzY0YyIgc3Ryb2tlLXdpZHRoPSI2Ii8+PHBhdGggZD0iTTM0NyAxOTdINzIwTTM0NyAyNDRINjY1TTM0NyAyOTBINjk3IiBzdHJva2U9IiM3MDUyNTkiIHN0cm9rZS13aWR0aD0iMTYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjcwIiB5PSI1MjAiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhIiBmb250LXNpemU9IjI1IiBmaWxsPSIjZjNlNWM0IiBsZXR0ZXItc3BhY2luZz0iMyI+U1pFTcOJTFlFUyBCRVNaw4FNT0zDk0sgwrcgSUxMVVNaVFLDgUNJw5M8L3RleHQ+PC9zdmc+" alt="A témát jelképező grafika; nem valós személyek" width="1000" height="563" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Saját illusztráció: A témát jelképező grafika; nem valós személyek · Félkarú Rabló számára készült grafika · Szabadon felhasználható</span>
                 <span class="card-label">Riport</span>
                 <h3>„A főnököm chipet ültetett az agyamba”</h3>
                 <p>Személyes beszámolókon alapuló riport a budapesti chemsex-világról és a szerhasználat következményeiről.</p>
@@ -585,79 +788,131 @@ footer {
 
         <div class="grid">
 
-            <a class="card" href="2026-12-29-hirtv-atv-index-fidesz-media-hirkommentar.html">
+            <a class="card has-thumb" href="2026-12-29-hirtv-atv-index-fidesz-media-hirkommentar.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/atv-szekhaz.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Atv-szekhaz.jpg/960px-Atv-szekhaz.jpg" alt="ATV-székház Kőbányán, 2010" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: ATV-székház Kőbányán, 2010 · Czimmy · CC BY-SA 3.0</span>
                 <span class="card-label">Hírkommentár</span>
                 <h3>A Hír TV lekapcsolása még nem jelentené a propaganda végét</h3>
                 <p>A Hír TV jövője bizonytalan. Panyi Szabolcs és a Direkt36 értesülései nyomán azt vizsgáljuk, miért értékelődhet fel az ATV, az Index és a TV2 szerepe.</p>
             </a>
 
-            <a class="card" href="2026-12-29-japan-kivegzes-halalbuntetes-velemeny.html">
+            <a class="card has-thumb" href="2026-12-29-japan-kivegzes-halalbuntetes-velemeny.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/tokyo-court-complex-building.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tokyo_Court_Complex_Building.jpg/960px-Tokyo_Court_Complex_Building.jpg" alt="Tokiói bírósági épület, 2018; nem az ügy tárgyalásának helyszíne" width="960" height="636" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Tokiói bírósági épület, 2018; nem az ügy tárgyalásának helyszíne · Kakidai · CC BY-SA 4.0</span>
                 <span class="card-label">Véleménycikk</span>
                 <h3>Van, amikor az életfogytiglan sem arányos – a japán kivégzés margójára</h3>
                 <p>A sagamiharai ápolóotthon tragédiája és négy magyar büntetőügy: vélemény az arányos büntetésről, az áldozatok méltóságáról és a halálbüntetésről.</p>
             </a>
 
-            <a class="card" href="2026-12-29-gronland-kuba-trump-hirkommentar.html">
+            <a class="card has-thumb" href="2026-12-29-gronland-kuba-trump-hirkommentar.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/nuuk-greenland-p-070650-00-04.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Nuuk%2C_Greenland_%28P-070650-00-04%29.jpg/960px-Nuuk%2C_Greenland_%28P-070650-00-04%29.jpg" alt="Nuuk látképe, 2026. szeptember" width="960" height="640" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Nuuk látképe, 2026. szeptember · © Európai Unió, 2026 / Aurore Martignoni · CC BY 4.0</span>
                 <span class="card-label">Hírkommentár</span>
                 <h3>Havannától Nuukig: miért vált újra kényelmetlenné Grönland számára Trump szava?</h3>
                 <p>Jens-Frederik Nielsen négyszer utasította vissza Trump tárgyalási kezdeményezését a grönlandi válság idején. A Kuba elleni amerikai csapás után különösen fontos a grönlandi önrendelkezés és a dán szövetségi politika közötti egyensúly.</p>
             </a>
 
-            <a class="card" href="2026-12-26-varhegyi-attila-jegyzet.html">
+            <a class="card has-thumb" href="2026-12-26-varhegyi-attila-jegyzet.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/kunigunda-strae-64-so-2021-kaszasdulo.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kunigunda_Stra%C3%9Fe_64%2C_SO%2C_2021_Kasz%C3%A1sd%C5%B1l%C5%91.jpg/960px-Kunigunda_Stra%C3%9Fe_64%2C_SO%2C_2021_Kasz%C3%A1sd%C5%B1l%C5%91.jpg" alt="Kunigunda úti tévészékház, 2021" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Kunigunda úti tévészékház, 2021 · Globetrotter19 · CC BY-SA 3.0</span>
                 <span class="card-label">Jegyzet</span>
                 <h3>Szolnoktól a Kunigunda útig: Várhegyi Attila és a közmédia ötödik emelete</h3>
                 <p>Jegyzet Várhegyi Attila szolnoki hűtlen kezelési ügyéről, közmédiás megbízásairól, a feltárt pénzügyi visszásságokról és a vezetői felelősségről.</p>
             </a>
 
-            <a class="card" href="2026-12-25-hazszabaly-jegyzet.html">
+            <a class="card has-thumb" href="2026-12-25-hazszabaly-jegyzet.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/chambre-deputes-parlement-hongrois.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Chambre_d%C3%A9put%C3%A9s_Parlement_hongrois.jpg/960px-Chambre_d%C3%A9put%C3%A9s_Parlement_hongrois.jpg" alt="A magyar Országház képviselőházi ülésterme, 2011" width="960" height="636" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: A magyar Országház képviselőházi ülésterme, 2011 · Yelkrokoyade · CC BY-SA 3.0</span>
                 <span class="card-label">Jegyzet</span>
                 <h3>A parlamenti vita nem pártrendezvény</h3>
                 <p>Jegyzet a december 22-i házszabály-módosításról, az elmúlt hónapok rendzavarásairól és a tényszerű parlamenti vita feltételeiről.</p>
             </a>
 
-            <a class="card" href="2026-12-25-bango-sandor-jegyzet.html">
+            <a class="card has-thumb" href="2026-12-25-bango-sandor-jegyzet.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/justitia-szobra-a-kuria-epuleteben.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/8/81/Justitia_szobra_a_K%C3%BAria_%C3%A9p%C3%BClet%C3%A9ben.jpg" alt="Justitia szobra, 2016; nem az érintett személyek vagy helyszín" width="943" height="656" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Justitia szobra, 2016; nem az érintett személyek vagy helyszín · Duke83 · CC BY-SA 4.0</span>
                 <span class="card-label">Jegyzet</span>
                 <h3>Bangó Sándor ügye: a bocsánatkérés nem helyettesíti a vallomást</h3>
                 <p>Bangó Sándor egymásnak ellentmondó nyilatkozatai jogi tisztázást igényelnek. Az április 24-i interjú már nem befolyásolhatta az április 12-i választást.</p>
             </a>
 
-            <a class="card" href="2026-12-25-pocs-mentelmi-jog-kommentar.html">
+            <a class="card has-thumb" href="2026-12-25-pocs-mentelmi-jog-kommentar.html">
+                <div class="card-visual thumb-contain">
+                    <img class="card-image" src="kepek/pocs-janos-jaszsag.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/P%C3%B3cs_J%C3%A1nos_J%C3%A1szs%C3%A1g.jpg/960px-P%C3%B3cs_J%C3%A1nos_J%C3%A1szs%C3%A1g.jpg" alt="Pócs János, 2017" width="750" height="1000" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Pócs János, 2017 · H.andras · CC BY-SA 4.0</span>
                 <span class="card-label">Hírkommentár</span>
                 <h3>Pócs János három ülésnapja: mire való a mentelmi jog?</h3>
                 <p>December 7-én felfüggesztették Pócs János mentelmi jogát, és megerősítették három ülésnapos kitiltását. A két döntés jogi és politikai háttere.</p>
             </a>
 
-            <a class="card" href="2026-12-25-ruanda-albania-dania-jegyzet.html">
+            <a class="card has-thumb" href="2026-12-25-ruanda-albania-dania-jegyzet.html">
+                <div class="card-visual thumb-contain">
+                    <img class="card-image" src="kepek/mette-frederiksen-by-christian-ursilva-2025.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mette_Frederiksen_by_Christian_Ursilva_%282025%29.jpg/960px-Mette_Frederiksen_by_Christian_Ursilva_%282025%29.jpg" alt="Mette Frederiksen, 2025. december" width="667" height="1000" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Mette Frederiksen, 2025. december · Christian Ursilva from København, Danmark · CC BY-SA 4.0</span>
                 <span class="card-label">Jegyzet</span>
                 <h3>London és Róma már megpróbálta. Miért járna jobban Dánia Ruandával?</h3>
                 <p>A brit ruandai program kudarcának és az olasz–albán modell költségeinek tükrében a dán kezdeményezés is komoly pénzügyi, jogi és gyakorlati kockázatokat hordoz.</p>
             </a>
 
-            <a class="card" href="tuzson.html">
+            <a class="card has-thumb" href="tuzson.html">
+                <div class="card-visual thumb-contain">
+                    <img class="card-image" src="kepek/tuzson-bence.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/7/7c/Tuzson_Bence.png" alt="Tuzson Bence, 2024. szeptember" width="750" height="1000" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Tuzson Bence, 2024. szeptember · Tolnatáj Televízió · CC BY 3.0</span>
                 <span class="card-label">Jegyzet</span>
                 <h3>Nem volt fideszes áldozat</h3>
                 <p>Közéleti jegyzet Tuzson Bence kijelentéseiről.</p>
             </a>
 
-            <a class="card" href="dezse.html">
+            <a class="card has-thumb" href="dezse.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/rakoskereszturi-lakotelep.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/R%C3%A1koskereszt%C3%BAri_lak%C3%B3telep.jpg/960px-R%C3%A1koskereszt%C3%BAri_lak%C3%B3telep.jpg" alt="Lakóépületek Rákoskeresztúron, 2012; illusztráció" width="960" height="638" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Lakóépületek Rákoskeresztúron, 2012; illusztráció · Vince · CC BY-SA 4.0</span>
                 <span class="card-label">Jegyzet</span>
                 <h3>Nem így képzeltem</h3>
                 <p>Vélemény a lakhatásról és a közéleti vitáról.</p>
             </a>
 
-            <a class="card" href="festmeny.html">
+            <a class="card has-thumb" href="festmeny.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/paintbrush-and-palette.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Paintbrush_and_palette.JPG/960px-Paintbrush_and_palette.JPG" alt="Ecset és festőpaletta, 2012" width="960" height="540" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Ecset és festőpaletta, 2012 · Sebastian Grünwald · CC BY 3.0</span>
                 <span class="card-label">Jegyzet</span>
                 <h3>Festmény</h3>
                 <p>Jegyzet politikai portrékról, a művészi szabadságról és a festészet, illetve a hatalom kapcsolatáról.</p>
             </a>
 
-            <a class="card" href="barathegy.html">
+            <a class="card has-thumb" href="barathegy.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/access-ramp-1.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Access_Ramp_1.JPG/960px-Access_Ramp_1.JPG" alt="Akadálymentes rámpa; nem a Baráthegyi Majorság" width="960" height="720" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Illusztráció: Akadálymentes rámpa; nem a Baráthegyi Majorság · jsg1224 · CC BY-SA 3.0</span>
                 <span class="card-label">Jegyzet</span>
                 <h3>Aki nem dolgozik, ne is egyék?</h3>
                 <p>Személyes írás a fogyatékossággal élők álláskeresési nehézségeiről és a Baráthegyi Majorság foglalkoztatási példájáról.</p>
             </a>
 
-            <a class="card" href="osztie.html">
+            <a class="card has-thumb" href="osztie.html">
+                <div class="card-visual">
+                    <img class="card-image" src="kepek/belvarosi-nagyboldogasszony-foplebania-templom-front-view.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Belv%C3%A1rosi_Nagyboldogasszony_Fopl%C3%A9b%C3%A1nia_templom_front_view.jpg/960px-Belv%C3%A1rosi_Nagyboldogasszony_Fopl%C3%A9b%C3%A1nia_templom_front_view.jpg" alt="Budapest-Belvárosi Nagyboldogasszony-templom, 2023" width="960" height="640" loading="lazy" decoding="async">
+                </div>
+                <span class="card-credit">Archív kép: Budapest-Belvárosi Nagyboldogasszony-templom, 2023 · Hitrandil · CC BY-SA 4.0</span>
                 <span class="card-label">Jegyzet</span>
                 <h3>Vizet prédikál és whiskeyt iszik</h3>
                 <p>Közéleti jegyzet Osztie Zoltán plébános politikai megszólalásairól, az egyház és a pártpolitika viszonyáról.</p>
@@ -717,6 +972,65 @@ footer {
 
     </section>
 
+<details class="image-credits" id="kepforrasok">
+        <summary>Képek és licencek (52 képi anyag)</summary>
+        <p>A kezdőlapon archív fényképek és tematikus illusztrációk szerepelnek. Ezek nem minden esetben a cikkben leírt eseményről készültek; a képaláírások jelzik a különbséget. Az anyagok forrása és az alkalmazandó licenc az alábbiakban olvasható. A saját grafikai illusztrációk a Félkarú Rabló számára készültek. Letöltött képeink méretre optimalizáltak; a kártyanézet a képaránytól függően vágott lehet. A Creative Commons-licencek feltételei a képekre külön vonatkoznak.</p>
+        <ol>
+            <li><strong>University of Debrecen - Main building.jpg</strong> · Horváth Árpád · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:University_of_Debrecen_-_Main_building.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>A Magyar Nemzeti Bank épülete Budapest1.jpg</strong> · 12akd · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:A_Magyar_Nemzeti_Bank_%C3%A9p%C3%BClete_Budapest1.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Bajcsy-korhaz.jpg</strong> · Czimmy · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Bajcsy-korhaz.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Balaton view from Tihany.jpg</strong> · Jarba · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Balaton_view_from_Tihany.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Rákoskeresztúri lakótelep.jpg</strong> · Vince · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:R%C3%A1koskereszt%C3%BAri_lak%C3%B3telep.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Stadion és elszámolás – grafikai illusztráció</strong> · Félkarú Rabló számára készült grafika · Szabadon felhasználható · Eredeti, szerkesztett vektorgrafika; nem dokumentumfotó.</li>
+<li><strong>Dancsó Péter 2015.jpg</strong> · Pátzay Ádám - Dancsó Péter · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Dancs%C3%B3_P%C3%A9ter_2015.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Paksi atomerőmű.JPG</strong> · Barna Rovács (Rovibroni) · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Paksi_atomer%C5%91m%C5%B1.JPG">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Belgrade - House of the National Assembly of the Republic of Serbia (55664682536).jpg</strong> · Jorge Franganillo · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Belgrade_-_House_of_the_National_Assembly_of_the_Republic_of_Serbia_(55664682536).jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>NAV Észak-budapesti Adó- és Vámigazgatósága.jpg</strong> · 12akd · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:NAV_%C3%89szak-budapesti_Ad%C3%B3-_%C3%A9s_V%C3%A1migazgat%C3%B3s%C3%A1ga.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>The storming of the gallery by the united opposition parties before the opening of the session (Budapest, December 1904).jpg</strong> · Ismeretlen alkotó, Das interessante Blatt · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Közkincs</a> · <a href="https://commons.wikimedia.org/wiki/File:The_storming_of_the_gallery_by_the_united_opposition_parties_before_the_opening_of_the_session_(Budapest,_December_1904).jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Tokaj Hetszolo vineyard.jpg</strong> · Jerzy Kociatkiewicz from Colchester, United Kingdom · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Tokaj_Hetszolo_vineyard.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Debrecen vasutallomas.jpg</strong> · Tanár · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Debrecen_vasutallomas.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Scrolling on phone.jpg</strong> · Japanexperterna.se · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Scrolling_on_phone.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Locked Cartoon Laptop.svg</strong> · Free Clip Art · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Locked_Cartoon_Laptop.svg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Cashier handing receipt.jpg</strong> · Tessa Bury · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Cashier_handing_receipt.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Analyzing Financial Data (5099605109).jpg</strong> · Dave Dugdale from Superior, USA · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Analyzing_Financial_Data_(5099605109).jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Vámbéry Ármin Gimnázium, Dunaszerdahely.jpg</strong> · Spravy · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:V%C3%A1mb%C3%A9ry_%C3%81rmin_Gimn%C3%A1zium,_Dunaszerdahely.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Etele Plaza (4).jpg</strong> · Elekes Andor · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Etele_Plaza_(4).jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Flood protection embankment on the Tisza river at Cigánd.jpg</strong> · Szilas · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Flood_protection_embankment_on_the_Tisza_river_at_Cig%C3%A1nd.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>MTV-székház.jpg</strong> · Biki · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:MTV-sz%C3%A9kh%C3%A1z.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Fő utca 81, Bem rakpart felőli oldal, Budapest 2021.jpg</strong> · August Dominus · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:F%C5%91_utca_81,_Bem_rakpart_fel%C5%91li_oldal,_Budapest_2021.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Machine works on production line with parts.jpg</strong> · Shixart1985 · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Machine_works_on_production_line_with_parts.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Ludovika. Main building (E). Mid part. - Orczy garden, Budapest District VIII.JPG</strong> · Globetrotter19 · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Ludovika._Main_building_(E)._Mid_part._-_Orczy_garden,_Budapest_District_VIII.JPG">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>OTP Bank ATM, 2017 Hungexpo.jpg</strong> · Globetrotter19 · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:OTP_Bank_ATM,_2017_Hungexpo.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Marine Le Pen à Mormant-sur-Vernisson le 9 juin 2025.jpg</strong> · Vox España · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> · <a href="https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>EPPO Luxembourg 01.jpg</strong> · FrDr · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:EPPO_Luxembourg_01.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Gazdasági Versenyhivatal logo.png</strong> · Hungarian Competition Authority (GVH, Gazdasági Versenyhivatal) · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Gazdas%C3%A1gi_Versenyhivatal_logo.png">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Kunigunda Straße 64, SO, 2021 Kaszásdűlő.jpg</strong> · Globetrotter19 · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kunigunda_Stra%C3%9Fe_64,_SO,_2021_Kasz%C3%A1sd%C5%B1l%C5%91.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Spielplatz, Szabadságstrasse, 2023 Csepel.jpg</strong> · Globetrotter19 · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Spielplatz,_Szabads%C3%A1gstrasse,_2023_Csepel.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Calculator (5639214967).jpg</strong> · jakeandlindsay · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Calculator_(5639214967).jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Banderas europeas en la Comisión Europea.jpg</strong> · Amio Cajander · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Banderas_europeas_en_la_Comisi%C3%B3n_Europea.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Hungarian Parliament Building from across the Danube, 2025-01-11.jpg</strong> · Kilyann Le Hen · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>CityHallMiskolc01.jpg</strong> · Szalax · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:CityHallMiskolc01.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Tax calculator.jpg</strong> · Joe lope · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Tax_calculator.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Hungarian State Opera House, Budapest.jpg</strong> · Slyronit · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Hungarian_State_Opera_House,_Budapest.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Wings Laparoscopic operating theatre.jpg</strong> · Dr.jayesh amin · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Wings_Laparoscopic_operating_theatre.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>BMW i3 charging Hungary.jpg</strong> · Albert Lugosi; feldolgozás: Mariordo (Mario Roberto Durán Ortiz) · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:BMW_i3_charging_Hungary.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Mohács, Duna 2024 01.jpg</strong> · Pasztilla aka Attila Terbócs · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Moh%C3%A1cs,_Duna_2024_01.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>20240907 105348 Aszód Városháza.jpg</strong> · Solymári · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:20240907_105348_Asz%C3%B3d_V%C3%A1rosh%C3%A1za.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Justitia szobra a Kúria épületében.jpg</strong> · Duke83 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Justitia_szobra_a_K%C3%BAria_%C3%A9p%C3%BClet%C3%A9ben.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>A témát jelképező grafika; nem valós személyek</strong> · Félkarú Rabló számára készült grafika · Szabadon felhasználható · Eredeti, szerkesztett vektorgrafika; nem dokumentumfotó.</li>
+<li><strong>Atv-szekhaz.jpg</strong> · Czimmy · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Atv-szekhaz.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Tokyo Court Complex Building.jpg</strong> · Kakidai · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Tokyo_Court_Complex_Building.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Nuuk, Greenland (P-070650-00-04).jpg</strong> · © Európai Unió, 2026 / Aurore Martignoni · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Nuuk,_Greenland_(P-070650-00-04).jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Chambre députés Parlement hongrois.jpg</strong> · Yelkrokoyade · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Chambre_d%C3%A9put%C3%A9s_Parlement_hongrois.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Pócs János Jászság.jpg</strong> · H.andras · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:P%C3%B3cs_J%C3%A1nos_J%C3%A1szs%C3%A1g.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Mette Frederiksen by Christian Ursilva (2025).jpg</strong> · Christian Ursilva from København, Danmark · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Mette_Frederiksen_by_Christian_Ursilva_(2025).jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Tuzson Bence.png</strong> · Tolnatáj Televízió · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Tuzson_Bence.png">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést. Eredeti videó: https://www.youtube.com/watch?v=PRA1XUXPuUg</li>
+<li><strong>Paintbrush and palette.JPG</strong> · Sebastian Grünwald · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Paintbrush_and_palette.JPG">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Access Ramp 1.JPG</strong> · jsg1224 · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Access_Ramp_1.JPG">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+<li><strong>Belvárosi Nagyboldogasszony Foplébánia templom front view.jpg</strong> · Hitrandil · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Belv%C3%A1rosi_Nagyboldogasszony_Fopl%C3%A9b%C3%A1nia_templom_front_view.jpg">Eredeti kép és adatlap</a> · Méretre optimalizált JPEG; a kártyanézet az arányokhoz igazítja a megjelenítést.</li>
+        </ol>
+    </details>
+
 </main>
 
 <footer>
@@ -744,6 +1058,58 @@ footer {
 
 <script>
 (() => {
+    // Képek: a GitHubra feltöltött helyi JPEG az elsődleges. Ha hiányzik,
+    // a Wikimedia legális példányát próbáljuk, majd semleges illusztrációt.
+    const genericThumb = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NjAiIGhlaWdodD0iNTQwIj48cmVjdCB3aWR0aD0iOTYwIiBoZWlnaHQ9IjU0MCIgZmlsbD0iI2YzZTFiNSIvPjxwYXRoIGQ9Ik0wIDQ4MEw5NjAgMTAwIiBzdHJva2U9IiNkNWFhNWUiIHN0cm9rZS13aWR0aD0iMTQwIiBvcGFjaXR5PSIuNDUiLz48cGF0aCBkPSJNMjQwIDE2MEg3MjBWMzkwSDI0MFoiIGZpbGw9IiNmZmY5ZWIiIHN0cm9rZT0iIzhkNjMyZSIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTI5MCAyMjBINjcwTTI5MCAyNzBINjcwTTI5MCAzMjBINTU1IiBzdHJva2U9IiNhNzdjNDIiIHN0cm9rZS13aWR0aD0iMTUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjx0ZXh0IHg9IjQ4MCIgeT0iNDUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSIgZm9udC1zaXplPSIzMCIgZmlsbD0iIzU5NDAxZiI+RsOJTEtBUsOaIFJBQkzDkzwvdGV4dD48L3N2Zz4=";
+    function thumbFallback(img) {
+        const url = img.dataset.fallback;
+        if (url && img.getAttribute("src") !== url) {
+            img.removeAttribute("data-fallback");
+            img.src = url;
+        } else if (img.getAttribute("src") !== genericThumb) {
+            img.src = genericThumb;
+            img.alt = "Semleges szerkesztőségi illusztráció";
+            const credit = img.closest(".card")?.querySelector(".card-credit");
+            if (credit) credit.textContent = "Saját helyettesítő illusztráció (az eredeti kép átmenetileg nem elérhető).";
+        }
+    }
+    for (const img of document.querySelectorAll(".card-image")) {
+        img.addEventListener("error", () => thumbFallback(img));
+        if (img.complete && img.naturalWidth === 0) thumbFallback(img);
+    }
+    // A később hozzáadott cikkeknek is legyen kártyaképe:
+    // csak ellenőrzött licencű, az adott cikkben feltüntetett képet használunk.
+    for (const card of document.querySelectorAll("#hirek a.card:not(.has-thumb), #velemeny a.card:not(.has-thumb)")) {
+        const visual = document.createElement("div");
+        visual.className = "card-visual";
+        const img = document.createElement("img");
+        img.className = "card-image";img.loading = "lazy";img.decoding = "async";
+        img.alt = "Szerkesztőségi illusztráció";img.src = genericThumb;
+        const credit = document.createElement("span");credit.className = "card-credit";
+        credit.textContent = "Saját szerkesztőségi illusztráció.";
+        visual.append(img);card.prepend(credit);card.prepend(visual);card.classList.add("has-thumb");
+        fetch(card.href, {credentials: "same-origin"}).then(response => {
+            if (!response.ok) return null;
+            return response.text();
+        }).then(markup => {
+            if (!markup) return;
+            const doc = new DOMParser().parseFromString(markup, "text/html");
+            const fig = [...doc.querySelectorAll("figure")].find(f =>
+                f.querySelector("img") &&
+                [...f.querySelectorAll("figcaption a[href]")].some(a => /^https:\/\/creativecommons\.org\/(licenses\/by(?:-sa)?\/|publicdomain\/)/i.test(a.href)) &&
+                [...f.querySelectorAll("figcaption a[href]")].some(a => /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/i.test(a.href)));
+            if (!fig) return;
+            const photo=fig.querySelector("img");
+            const u=new URL(photo.getAttribute("src"),card.href);
+            if (u.protocol!=="https:" || !["upload.wikimedia.org","thumb.wikimedia.org"].includes(u.hostname)) return;
+            img.src=u.href;img.alt=photo.alt || "Archív illusztráció";
+            credit.textContent=fig.querySelector("figcaption").textContent.trim();
+            const list=document.querySelector("#kepforrasok ol");
+            if(list){ const item=document.createElement("li");item.append(document.createTextNode(credit.textContent+" "));for(const original of fig.querySelectorAll("figcaption a[href]")){const link=document.createElement("a");link.href=original.href;link.textContent=original.textContent;item.append(link,document.createTextNode(" · "));}list.append(item); }
+            img.addEventListener("error",()=>thumbFallback(img),{once:true});
+        }).catch(()=>{});
+    }
+
     const search = document.getElementById("searchInput");
     const status = document.getElementById("searchStatus");
     const emptyNews = document.getElementById("hirek-ures");
@@ -770,7 +1136,8 @@ footer {
 
             for (const card of cards) {
 
-                const haystack = normalize(heading + " " + card.textContent);
+                const searchable = [...card.querySelectorAll(".card-label, h3, p")].map(node => node.textContent).join(" ");
+                const haystack = normalize(heading + " " + searchable);
 
                 card.hidden = !words.every(word => haystack.includes(word));
 
@@ -803,5 +1170,6 @@ footer {
 
 </body>
 </html>
+
 
 
