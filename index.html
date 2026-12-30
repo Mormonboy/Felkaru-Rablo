@@ -4,8 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-
 <title>Félkarú Rabló</title>
 <meta name="description" content="Forrásolt hírek és tudósítások, valamint külön rovatban közéleti vélemények és jegyzetek.">
 
@@ -235,27 +233,6 @@ footer {
     overflow-wrap: break-word;
 }
 
-/* Cloudflare-ellenőrző: a láblécben, középre rendezve */
-.footer-verification {
-    width: min(100%, 360px);
-    margin: 24px auto 0;
-    padding-top: 16px;
-    border-top: 1px solid #c99a3b;
-}
-
-.footer-verification h2 {
-    margin: 0 0 10px;
-    font: 600 14px/1.4 Calibri, Arial, sans-serif;
-    color: #51442e;
-}
-
-.verification-widget {
-    display: flex;
-    justify-content: center;
-    max-width: 100%;
-    overflow-x: auto;
-}
-
 @media (max-width: 340px) {
     footer {
         padding-left: 10px;
@@ -268,16 +245,48 @@ footer {
 .card-visual { position: relative; margin: 0 -25px 9px; aspect-ratio: 16 / 9; overflow: hidden; background: #e7d5ad; box-shadow: inset 0 -1px 0 #e4c47d; }
 .card-image { display:block; width:100%; height:100%; object-fit:cover; object-position:center 42%; }
 .thumb-contain .card-image { object-fit:contain; object-position:center; }
-.card-credit { display:block; margin:0 0 8px; color:#5f503a; font-size:11px; line-height:1.35; overflow-wrap:anywhere; text-align:left; }
+.card-credit { display:block; margin:0 0 8px; color:#5f503a; font-size:13px; line-height:1.45; overflow-wrap:anywhere; text-align:left; }
 .image-credits {margin-top:42px;border:1px solid #e6c77e;border-radius:6px;padding:14px 18px;background:#fff0cf;color:#403522;}
 .image-credits summary {font-weight:bold;cursor:pointer;font-size:16px;}
 .image-credits p {margin:10px 0;line-height:1.5;text-align:justify;hyphens:auto;}
 .image-credits ol {margin:12px 0 0;padding-left:22px;}
 .image-credits li {margin:8px 0;line-height:1.5;overflow-wrap:anywhere;font-size:14px;}
 .image-credits a {color:#62400e;text-underline-offset:2px;}
-@media (max-width:600px) {.card.has-thumb {padding:0 18px 20px;} .card-visual {margin-left:-18px;margin-right:-18px;} .card-credit {font-size:11px;} }
+@media (max-width:600px) {.card.has-thumb {padding:0 18px 20px;} .card-visual {margin-left:-18px;margin-right:-18px;} .card-credit {font-size:13px;} }
+
+
+/* Accessible search and readable image attribution */
+.search-controls{display:flex;gap:8px;align-items:stretch;flex-wrap:wrap}
+.search-controls input{flex:1 1 220px;min-width:0;width:auto}
+.search-controls button{border:1px solid #a87b2c;color:#403522;background:#fff0cf;border-radius:6px;padding:12px 16px;font:700 15px Calibri,Arial,sans-serif;cursor:pointer}
+.search-controls button:focus-visible,.share-facebook:focus-visible{outline:3px solid #855b12;outline-offset:3px}
+.share-facebook{display:inline-block;margin-top:16px;padding:9px 14px;border:1px solid #c99a3b;border-radius:6px;font-weight:bold;color:#403522;text-decoration:none;background:#fff9eb}
+.share-facebook:hover{text-decoration:underline}
+.front-section{scroll-margin-top:12px}
+@media(max-width:600px){.image-credits li{font-size:15px}.site-nav a{padding:5px 0}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 
 </style>
+
+<link rel="canonical" href="https://felkarurablo.hu/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Félkarú Rabló">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:url" content="https://felkarurablo.hu/">
+<meta property="og:title" content="Félkarú Rabló">
+<meta property="og:description" content="Forrásolt hírek és tudósítások, valamint külön rovatban közéleti vélemények és jegyzetek.">
+<meta property="og:image" content="https://felkarurablo.hu/kepek/felkaru-rablo-megosztas.jpg">
+<meta property="og:image:alt" content="A Félkarú Rabló arculati borítóképe">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Félkarú Rabló">
+<meta name="twitter:description" content="Forrásolt hírek és tudósítások, valamint külön rovatban közéleti vélemények és jegyzetek.">
+<meta name="twitter:image" content="https://felkarurablo.hu/kepek/felkaru-rablo-megosztas.jpg">
+<meta name="twitter:image:alt" content="A Félkarú Rabló arculati borítóképe">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://felkarurablo.hu/#szerkesztoseg","name":"Félkarú Rabló","url":"https://felkarurablo.hu/","image":"https://felkarurablo.hu/kepek/felkaru-rablo-megosztas.jpg"},{"@type":"WebSite","@id":"https://felkarurablo.hu/#weboldal","name":"Félkarú Rabló","url":"https://felkarurablo.hu/","description":"Forrásolt hírek és tudósítások, valamint külön rovatban közéleti vélemények és jegyzetek.","inLanguage":"hu-HU","publisher":{"@id":"https://felkarurablo.hu/#szerkesztoseg"}},{"@type":"WebPage","@id":"https://felkarurablo.hu/#fooldal","url":"https://felkarurablo.hu/","name":"Félkarú Rabló","description":"Forrásolt hírek és tudósítások, valamint külön rovatban közéleti vélemények és jegyzetek.","isPartOf":{"@id":"https://felkarurablo.hu/#weboldal"},"inLanguage":"hu-HU","primaryImageOfPage":{"@type":"ImageObject","url":"https://felkarurablo.hu/kepek/felkaru-rablo-megosztas.jpg","width":1200,"height":630}}]}
+</script>
 </head>
 
 <body>
@@ -297,7 +306,10 @@ footer {
 
     <div class="search-box" id="frontSearch" role="search" hidden>
         <label class="search-label" for="searchInput">Keresés a főoldalon</label>
-        <input type="search" id="searchInput" placeholder="Cikk címe, rovat vagy kulcsszó">
+        <div class="search-controls">
+            <input type="search" id="searchInput" placeholder="Cikk címe, rovat vagy kulcsszó" autocomplete="off">
+            <button type="button" id="searchClear" hidden>Keresés törlése</button>
+        </div>
         <p id="searchStatus" class="search-status" role="status" hidden></p>
     </div>
 
@@ -312,7 +324,7 @@ footer {
             <!-- ÚJ HÍRKÁRTYÁK HELYE -->
             <a class="card has-thumb" href="2026-12-30-operettszinhaz-atvilagitas-kiss-b-atilla.html">
                 <div class="card-visual">
-                    <img class="card-image" src="kepek/operettszinhaz-2012.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/4/40/Budapesti_Operett_Sz%C3%ADnh%C3%A1z.JPG" alt="A Budapesti Operettszínház épülete, 2012. november" width="800" height="600" loading="lazy" decoding="async">
+                    <img class="card-image" src="kepek/operettszinhaz-2012.jpg" data-fallback="https://upload.wikimedia.org/wikipedia/commons/4/40/Budapesti_Operett_Sz%C3%ADnh%C3%A1z.JPG" alt="A Budapesti Operettszínház épülete, 2012. november" width="800" height="600" loading="eager" fetchpriority="high" decoding="async">
                 </div>
                 <span class="card-credit">Archív kép: A Budapesti Operettszínház épülete, 2012. november · Gabriell · CC BY-SA 4.0</span>
                 <span class="card-label">Hírmagyarázat</span>
@@ -1127,18 +1139,11 @@ footer {
         <a href="kapcsolat.html">Kapcsolat</a>
         <a href="adatvedelem.html">Adatvédelmi tájékoztató</a>
         <a href="disclaimer.html">Jogi nyilatkozat</a>
+        <a href="felhasznalas.html">Felhasználási feltételek</a>
     </div>
 
-    <div class="footer-verification" aria-labelledby="verification-title">
-        <h2 id="verification-title">Biztonsági ellenőrzés</h2>
-        <div class="verification-widget">
-            <div class="cf-turnstile"
-                     data-sitekey="0x4AAAAAAG8cSu1ObDuVU3OP"
-                     data-language="hu">
-                </div>
-        </div>
-    </div>
 
+    <a class="share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffelkarurablo.hu%2F" target="_blank" rel="noopener noreferrer">Megosztás a Facebookon</a>
 </footer>
 
 <script>
@@ -1197,6 +1202,7 @@ footer {
 
     const search = document.getElementById("searchInput");
     const status = document.getElementById("searchStatus");
+    const clear = document.getElementById("searchClear");
     const emptyNews = document.getElementById("hirek-ures");
 
     const sections = [...document.querySelectorAll(".front-section")].map(section => ({
@@ -1238,6 +1244,7 @@ footer {
 
         emptyNews.hidden = words.length > 0 || sections[0].cards.length > 0;
 
+        clear.hidden = !search.value;
         status.hidden = words.length === 0;
 
         status.textContent = matches ? matches + " találat." : "Nincs találat.";
@@ -1245,6 +1252,13 @@ footer {
     }
 
     search.addEventListener("input", filterCards);
+    clear.addEventListener("click", () => { search.value = ""; filterCards(); search.focus(); });
+    // If the target section was hidden by a search, restore it before the native anchor jump.
+    for (const link of document.querySelectorAll('.site-nav a[href^="#"]')) {
+        link.addEventListener("click", () => {
+            if (search.value) { search.value = ""; filterCards(); }
+        });
+    }
 
     filterCards();
 
