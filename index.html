@@ -269,6 +269,23 @@ footer {
 @media(max-width:600px){.image-credits li{font-size:15px}.site-nav a{padding:5px 0}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 
+
+
+/* A megújult embléma és a reszponzív fejléc. */
+header {padding:24px 20px;}
+.brand {display:flex;align-items:center;justify-content:center;gap:26px;max-width:1100px;margin:auto;}
+.brand-logo {width:clamp(112px, 15vw, 164px);height:auto;flex-shrink:0;display:block;}
+.brand-text {text-align:left;}
+.brand-text h1 {margin:0 0 8px;line-height:1.12;}
+.brand-text p {line-height:1.4;}
+@media (max-width:600px){
+  header {padding:20px 15px 24px;}
+  .brand {flex-direction:column;gap:10px;}
+  .brand-logo {width:136px;}
+  .brand-text {text-align:center;}
+  .brand-text h1 {font-size:clamp(28px, 8vw, 36px);}
+  .brand-text p {font-size:16px;}
+}
 </style>
 
 <link rel="canonical" href="https://felkarurablo.hu/">
@@ -295,8 +312,13 @@ footer {
 <body>
 
 <header>
-    <h1>Félkarú Rabló</h1>
-    <p>Közéleti hírek, vélemények és jegyzetek</p>
+    <div class="brand">
+        <img class="brand-logo" src="felkaru-rablo-emblema.png" alt="A Félkarú Rabló emblémája: egy ép jobb karú férfi, bal oldali műkezében naranccsal" width="600" height="600" decoding="async">
+        <div class="brand-text">
+            <h1>Félkarú Rabló</h1>
+            <p>Közéleti hírek, vélemények és jegyzetek</p>
+        </div>
+    </div>
 </header>
 
 <nav class="site-nav" aria-label="Ugrás a főoldal rovataihoz">
